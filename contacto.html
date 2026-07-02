@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Contacto</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #8C0A7B);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .formulario{
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            width: 400px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        h2{
+            text-align: center;
+            color: #333;
+        }
+
+        label{
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input, textarea{
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        textarea{
+            resize: none;
+            height: 100px;
+        }
+
+        button{
+            width: 100%;
+            background: #D656C5;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            margin-top: 15px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background: #e63e50;
+        }
+    </style>
+	
+</head>
+	
+<body>
+	
+	<br>
+	
+	<br>
+	<P style="text-align: center; font-size: 40PX;"></P>
+	
+	
+	
+	
+
+    <div class="formulario">
+		
+		<center>
+			CONTACTO
+	<a href="inicio.html"><button type="button">inicio</button></a>
+	<a href="galeria.html"><button type="button">galeria</button></a>
+	<a href="nosotros.html"><button type="button">nosotros</button></a>
+	<a href="contacto.html"><button type="button" >contacto</button>	</center></a>
+        <h2>Contáctanos</h2>
+
+        <form action="#" method="post">
+
+            <label for="nombre">Nombre Completo</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="correo">Correo Electrónico</label>
+            <input type="email" id="correo" name="correo" required>
+
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono">
+
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" required></textarea>
+
+            <button type="submit">Enviar</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
